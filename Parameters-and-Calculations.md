@@ -27,8 +27,11 @@ Easy peasy, just a few lines of JavaScript. But here's the catch: we want an aut
 ## JSON Input
 
 Let's divide the JSON input the author creates into three sections:
+
 1. Named parameters of the model
+
 1. Named objects that take parameters and can have methods called on them
+
 1. Named calculations created by calling methods on those objects
 
 The key here is item 2: we need some object that adds numbers together. Suppose that to accomplish this we have a class called `Add`. An instance of this class has two properties, `a` and `b`, and exposes a method `addNumbers()` which returns their sum.
